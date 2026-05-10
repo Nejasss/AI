@@ -1,0 +1,9 @@
+{
+  "name": "nvidia-nim-terminal",
+  "version": "1.0.0",
+  "description": "NVIDIA NIM AI Chat — Vercel Serverless",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  }
+}
